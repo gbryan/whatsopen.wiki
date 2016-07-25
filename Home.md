@@ -5,13 +5,13 @@ by Bryan Gaston
 
 ![load screen](https://s3-us-west-2.amazonaws.com/images.bryangaston.com/1_load_screen.jpg)
 
-![home screen](https://s3-us-west-2.amazonaws.com/images.bryangaston.com//2_home_screen.jpg) <br />
+![home screen](https://s3-us-west-2.amazonaws.com/images.bryangaston.com/2_home_screen.jpg) <br />
 Pick which type of food you want to find.
 
 ![open now](https://s3-us-west-2.amazonaws.com/images.bryangaston.com/4_open_now.jpg) <br />
 This view shows restaurants that are currently open.
 
-![open later](https://s3-us-west-2.amazonaws.com/images.bryangaston.com//5_open_later.jpg) <br />
+![open later](https://s3-us-west-2.amazonaws.com/images.bryangaston.com/5_open_later.jpg) <br />
 These restaurants are open later today.
 
 ![sort and filter](https://s3-us-west-2.amazonaws.com/images.bryangaston.com/6_sort_filter.jpg) <br />
